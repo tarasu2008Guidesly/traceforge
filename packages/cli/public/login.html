@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TraceForge · sign in</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="login">
+  <main class="card narrow">
+    <h1>TraceForge</h1>
+    <p class="muted">Customer bug to regression test. Enter the admin token from <code>traceforge.config.json</code> or <code>TF_ADMIN_TOKEN</code>.</p>
+    <form method="post" action="/login">
+      <label for="token">Admin token</label>
+      <input id="token" name="token" type="password" autocomplete="current-password" required minlength="16" />
+      <button type="submit">Sign in</button>
+    </form>
+    <p class="error" id="err" hidden>That token is not right.</p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

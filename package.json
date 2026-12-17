@@ -1,0 +1,27 @@
+{
+  "name": "traceforge-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Turn a customer bug into a regression test: HAR import or a live collector, masked traces, Jira text, Playwright tests and real verification.",
+  "workspaces": [
+    "packages/core",
+    "packages/sdk",
+    "packages/cli"
+  ],
+  "scripts": {
+    "build": "npm run build -w @traceforge/core && npm run build -w @traceforge/sdk && npm run build -w traceforge",
+    "test": "npm run build && node --test packages/core/test/*.test.mjs packages/cli/test/*.test.mjs",
+    "lint": "tsc -p packages/core --noEmit && tsc -p packages/cli --noEmit",
+    "e2e": "node e2e/run-e2e.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0",
+    "@playwright/test": "^1.66.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

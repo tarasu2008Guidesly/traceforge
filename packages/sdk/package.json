@@ -1,0 +1,11 @@
+{
+  "name": "@traceforge/sdk",
+  "version": "0.1.0",
+  "description": "TraceForge browser recorder: keeps the last minutes of clicks and API calls in the tab, masked, and sends them only when something fails.",
+  "main": "dist/traceforge.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "esbuild src/traceforge.ts --bundle --minify --format=iife --target=es2018 --outfile=dist/traceforge.js && esbuild src/traceforge.ts --bundle --format=iife --target=es2018 --outfile=dist/traceforge.debug.js"
+  },
+  "license": "MIT"
+}

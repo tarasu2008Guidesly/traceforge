@@ -1,0 +1,25 @@
+{
+  "name": "traceforge",
+  "version": "0.1.0",
+  "description": "Turn a customer bug into a regression test. Import a HAR file or run the self-hosted collector, get masked traces, a Jira bug, Playwright and testwhisper tests, and verify the fix for real.",
+  "type": "module",
+  "bin": {
+    "traceforge": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "public"
+  ],
+  "scripts": {
+    "build": "tsc -p . && node scripts/copy-sdk.mjs"
+  },
+  "dependencies": {
+    "@traceforge/core": "0.1.0"
+  },
+  "keywords": ["qa", "bug", "reproduction", "har", "playwright", "jira", "regression", "testwhisper"],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

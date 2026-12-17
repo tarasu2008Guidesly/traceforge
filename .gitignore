@@ -1,0 +1,12 @@
+node_modules/
+dist/
+packages/cli/public/sdk.js
+traceforge-bugs/
+traceforge-data/
+test-results/
+*.tmp
+.env
+.env.*
+!.env.example
+*.har
+!examples/**/*.har
